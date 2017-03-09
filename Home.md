@@ -32,6 +32,21 @@ home page with drop down list of languages
 home page with translated text
 ![](https://github.com/SaiTejasweeReddy/ASE_labAssignment7/blob/master/documentation/home_page_gender_translate.png)
 
+login on mobile
+![](https://github.com/SaiTejasweeReddy/ASE_labAssignment7/blob/master/documentation/login_mobile.png)
+
+registration on mobile
+![](https://github.com/SaiTejasweeReddy/ASE_labAssignment7/blob/master/documentation/register_mobile.png)
+
+home on mobile
+![](https://github.com/SaiTejasweeReddy/ASE_labAssignment7/blob/master/documentation/home_mobile.png)
+
+home on mobile with list of languages
+![](https://github.com/SaiTejasweeReddy/ASE_labAssignment7/blob/master/documentation/Home_1_Android.png)
+
+home on mobile with gender detected and text translated
+![](https://github.com/SaiTejasweeReddy/ASE_labAssignment7/blob/master/documentation/home_mobile_2.png)
+
 
 Below are the wireframes of the applications:
 
