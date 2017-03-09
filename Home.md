@@ -14,6 +14,25 @@ login page with alert message
 login page with credentials
 ![](https://github.com/SaiTejasweeReddy/ASE_labAssignment7/blob/master/documentation/login_page_correct.PNG)
 
+registration page
+![](https://github.com/SaiTejasweeReddy/ASE_labAssignment7/blob/master/documentation/register_page.PNG)
+
+registration page with details
+![](https://github.com/SaiTejasweeReddy/ASE_labAssignment7/blob/master/documentation/register_page_details.PNG)
+
+home page
+![](https://github.com/SaiTejasweeReddy/ASE_labAssignment7/blob/master/documentation/home_page.PNG)
+
+home page showing gender detection
+![](https://github.com/SaiTejasweeReddy/ASE_labAssignment7/blob/master/documentation/home_page_gender.png)
+
+home page with drop down list of languages
+![](https://github.com/SaiTejasweeReddy/ASE_labAssignment7/blob/master/documentation/home_page_list.png)
+
+home page with translated text
+![](https://github.com/SaiTejasweeReddy/ASE_labAssignment7/blob/master/documentation/home_page_gender_translate.png)
+
+
 Below are the wireframes of the applications:
 
 ![](https://github.com/SaiTejasweeReddy/ASE_labAssignment7/blob/master/documentation/wireframe_login_register.PNG)
